@@ -1,10 +1,12 @@
-# Niched
+# Niche
 
-Standalone home for the Niche page formerly mirrored in the LUMIO assets repository.
+Niche is organized as a small, maintainable front-end project.
 
-## Main page
+## Project structure
 
-- [Niche.html](Niche.html)
+- `NICHE/index.html` — page markup and structure
+- `NICHE/css/niche.css` — all page styling
+- `NICHE/js/niche.js` — interactions, navigation, and motion behavior
+- `NICHE/assets/netflix-cover.jpg` — locally bundled poster artwork
 
-This repository keeps the Niche page separate from LUMIO-OS. The page is preserved as a standalone HTML file.
-
+The root `index.html` forwards visitors to `NICHE/`, so the GitHub Pages URL remains unchanged. The legacy `Niche.html` URL also forwards to the new entry point.
