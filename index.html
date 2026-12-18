@@ -1,2 +1,20 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="0;url=./NICHE/"><link rel="canonical" href="./NICHE/"><title>Niche</title><script>location.replace("./NICHE/"+location.search+location.hash);</script></head><body><p>Opening <a href="./NICHE/">Niche</a>…</p></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://dhisjwhd-svg.github.io/Niche/">
+<title>Niche</title>
+<script>
+  const destination = new URL("./NICHE/", location.href);
+  const currentParams = new URLSearchParams(location.search);
+  for (const [key, value] of currentParams) {
+    if (!/^utm_/i.test(key)) destination.searchParams.append(key, value);
+  }
+  destination.hash = location.hash;
+  location.replace(destination.pathname + destination.search + destination.hash);
+</script>
+</head>
+<body><p>Opening <a href="./NICHE/">Niche</a>…</p></body>
+</html>
