@@ -1655,3 +1655,9 @@ main:after{right:clamp(18px,3.2vw,38px);bottom:clamp(18px,3.2vw,38px);border-rig
 .anime-recommendation-source{color:#77776f;text-decoration:none;border-bottom:1px solid #c9c9c1;padding-bottom:4px;font:500 9px "DM Mono",monospace;letter-spacing:.04em}
 .anime-recommendation-source:hover{color:#111;border-color:#111}
 @media(max-width:650px){.anime-recommendation{grid-template-columns:minmax(0,1fr);max-width:440px;gap:20px;margin-top:22px;padding:14px;border-radius:18px}.anime-recommendation-poster{width:min(100%,360px);max-height:620px;margin:0 auto}.anime-recommendation-copy{padding:4px 3px 8px}.anime-recommendation-copy h3{font-size:clamp(30px,9vw,43px)}.anime-recommendation-description{font-size:11px;margin-top:16px}.anime-recommendation-actions{gap:14px;margin-top:21px}}
+
+
+/* Temporary blank destination after entering Niche. */
+.blank-page{position:fixed;inset:0;z-index:100;background:#fff;min-height:100vh;min-height:100dvh;width:100vw;}
+body.is-blank-page{padding:0;background:#fff;}
+body.is-blank-page:before{display:none;}
