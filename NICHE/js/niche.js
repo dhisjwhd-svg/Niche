@@ -143,7 +143,7 @@
  document.getElementById('copySynthetiqRepo')?.addEventListener('click',async()=>{const value='https://github.com/kas021/Synthetiq-Modules',copyButton=document.getElementById('copySynthetiqRepo');try{await navigator.clipboard.writeText(value);copyButton.textContent='COPIED';}catch(e){copyButton.textContent='SELECT URL';}setTimeout(()=>{copyButton.textContent='COPY';},1800);});
  backCategories?.addEventListener('click',()=>{showCategories();window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});});
  const replayDirectoryEntrance=()=>{directory.classList.remove('is-entering','is-leaving');void directory.offsetWidth;directory.classList.add('is-entering');setTimeout(()=>directory.classList.remove('is-entering'),1500);};
- const exploreMode=new URLSearchParams(location.search).get('explore')==='1';
+ const exploreMode=new URLSearchParams(location.search).get('explore')==='1'||/\/explore\.html$/.test(location.pathname);
  if(exploreMode){
   if(hero){hero.hidden=true;hero.classList.add('hidden');}
   if(directory){directory.hidden=false;directory.classList.add('active');}
