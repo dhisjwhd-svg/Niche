@@ -431,10 +431,3 @@ main:before,main:after{width:clamp(48px,7vw,92px);height:clamp(48px,7vw,92px);bo
 }
 
 
-/* Keep the complete homepage artwork visible without cropping */
-.hero-image{background:#e7e5df}
-.hero-image img{object-fit:contain!important;object-position:center!important}
-@media(max-width:760px){
-  .hero-image{height:clamp(260px,72vw,440px)}
-  .hero-image img{object-fit:contain!important}
-}
