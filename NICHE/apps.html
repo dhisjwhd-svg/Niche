@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff"><meta name="color-scheme" content="light">
+<title>Apps · Niche</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/niche.css"><link rel="stylesheet" href="./css/page-transitions.css">
+
+</head>
+<body><main aria-label="Apps">
+<section class="directory active" id="nicheDirectory"><header class="dir-top"><a class="back" data-transition href="./categories.html">← All niches</a><a class="wordmark" data-transition href="./index.html">NICHE<span>/</span></a></header><section class="category-detail" id="categoryDetail"><h1>Apps</h1><div class="dir-rule"></div><div class="app-shelf" id="appShelf">
+  <section class="apps-library-hero" aria-labelledby="appsLibraryTitle">
+   <div class="apps-library-copy">
+     <h3 id="appsLibraryTitle">Apps</h3>
+    <p>Select an app to view its details.</p>
+   </div>
+   <div class="apps-library-art" aria-hidden="true">
+    <span class="apps-art-orbit orbit-one"></span><span class="apps-art-orbit orbit-two"></span>
+    <span class="apps-art-core"><svg viewBox="0 0 100 100" fill="none"><rect x="12" y="12" width="76" height="76" rx="23" stroke="currentColor" stroke-width="1.2"/><rect x="25" y="25" width="50" height="50" rx="15" stroke="currentColor" stroke-opacity=".55"/><path d="M39 61V39l22 22V39" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="50" r="43" stroke="currentColor" stroke-opacity=".16" stroke-dasharray="2 5"/></svg></span>
+   </div>
+  </section>
+  <div class="apps-library-toolbar">
+   <label class="apps-search" for="appsSearch">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 4.2 4.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    <input id="appsSearch" type="search" placeholder="Search your apps…" autocomplete="off" aria-label="Search apps">
+    <kbd>/</kbd>
+   </label>
+
+  </div>
+  <div class="apps-card-grid" id="appsCardGrid">
+   <a class="apps-library-card synthetiq-library-card" href="./synthetiq.html" data-transition data-app-name="Synthetiq Player" data-app-category="media" data-app-search="synthetiq player video photo media library modules server" aria-label="Open Synthetiq Player details">
+    <span class="apps-card-art">
+     <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/d2/56/5bd256c6-4248-209e-d691-7c61a716c8ac/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg" alt="" loading="lazy">
+    </span>
+    <span class="apps-card-content"><strong>Synthetiq Player</strong><small>Organize and play your videos and photos, with support for connected media modules.</small><span class="apps-card-open">View details <b>↗</b></span></span>
+   </a>
+   <a class="apps-library-card shionami-library-card" href="./shionami.html" data-transition data-app-name="Shionami" data-app-category="anime" data-app-search="shionami anime tracker watchlist episodes profile anilist" aria-label="Open Shionami details">
+    <span class="apps-card-art shionami-card-art">
+     <span class="shionami-card-logo" aria-hidden="true"><svg viewBox="0 0 96 96" fill="none"><defs><linearGradient id="shionamiCardGradient" x1="12" y1="8" x2="82" y2="90"><stop stop-color="#DCCBFF"/><stop offset="1" stop-color="#A9A0F2"/></linearGradient></defs><rect x="2" y="2" width="92" height="92" rx="25" fill="url(#shionamiCardGradient)"/><path d="M48 18c-5 9-12 14-21 16 9 3 16 9 21 19 5-10 12-16 21-19-9-2-16-7-21-16Z" fill="#fff" fill-opacity=".92"/><path d="M48 44c-8 12-15 18-25 21 11 3 19 8 25 20 6-12 14-17 25-20-10-3-17-9-25-21Z" fill="#fff"/><circle cx="48" cy="48" r="4" fill="#8878D8"/></svg></span>
+    </span>
+    <span class="apps-card-content"><strong>Shionami</strong><small>Track anime episodes, rate series and keep a personal watchlist.</small><span class="apps-card-open">View details <b>↗</b></span></span>
+   </a>
+  </div>
+  <div class="apps-empty-state" id="appsEmptyState" hidden><strong>No apps found</strong><p>Try a different search.</p><button type="button" id="clearAppsSearch">Clear search</a></div>
+ </div>
+ </section></section>
+</main><script src="./js/page-transitions.js" defer></script><script src="./js/apps-page.js" defer></script></body></html>
