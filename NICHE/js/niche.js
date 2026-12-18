@@ -8,6 +8,9 @@
     if(opening||!hero||!blank)return;
     opening=true;
     button.setAttribute('aria-busy','true');
+    button.disabled=true;
+    const label=document.getElementById('gateLabel');
+    if(label) label.textContent='Opening';
     const reveal=()=>{
       hero.hidden=true;
       blank.hidden=false;
