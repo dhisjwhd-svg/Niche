@@ -1661,3 +1661,9 @@ main:after{right:clamp(18px,3.2vw,38px);bottom:clamp(18px,3.2vw,38px);border-rig
 .blank-page{position:fixed;inset:0;z-index:100;background:#fff;min-height:100vh;min-height:100dvh;width:100vw;}
 body.is-blank-page{padding:0;background:#fff;}
 body.is-blank-page:before{display:none;}
+
+/* Dedicated blank destination: isolated from the retired directory layout. */
+#blankDestination{display:none!important;position:fixed;inset:0;z-index:9999;width:100vw;height:100vh;height:100dvh;min-height:100vh;min-height:100dvh;margin:0;padding:0;border:0;background:#fff;}
+#blankDestination.is-visible{display:block!important;}
+body.is-blank-page{margin:0!important;padding:0!important;min-height:100vh;min-height:100dvh;overflow:hidden!important;background:#fff!important;}
+body.is-blank-page:before,body.is-blank-page main:before,body.is-blank-page main:after{display:none!important;}
