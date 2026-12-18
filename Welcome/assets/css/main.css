@@ -270,3 +270,89 @@ body.is-blank-page:before,body.is-blank-page main:before,body.is-blank-page main
 .project-entry-url{display:inline-block;margin-top:22px;padding-bottom:6px;border-bottom:1px solid #b6a38f;color:#766657;font:9px 'DM Mono',monospace;letter-spacing:.08em;overflow-wrap:anywhere}
 .project-footnote{padding:18px 0 60px;color:#aaa198;font:9px 'DM Mono',monospace;letter-spacing:.16em}
 @media(max-width:700px){.project-entry{grid-template-columns:1fr;gap:22px}.project-preview{min-height:180px}.project-entry-meta{font-size:8px}.project-entry-copy h2{margin-top:18px}}
+
+
+/* Responsive layout system — phones, tablets and touch screens */
+img,svg,video,canvas{max-width:100%}
+button,a{-webkit-tap-highlight-color:transparent}
+.spa-inner{width:min(1160px,100%);margin:0 auto;padding-left:clamp(0px,2vw,22px);padding-right:clamp(0px,2vw,22px)}
+.spa-top{display:flex;align-items:center;justify-content:space-between;gap:14px;min-width:0;padding:18px 0;flex-wrap:wrap}
+.spa-meta{max-width:100%;overflow-wrap:anywhere}
+.artist-feature,.artist-detail-hero{min-width:0}
+.artist-feature img,.artist-detail img{max-width:100%;height:auto}
+.artist-story,.artist-feature-copy p,.archive-card p,.project-entry-copy p{overflow-wrap:break-word}
+.archive-grid,.artist-wrap,.artist-albums,.artist-timeline,.artist-sources{min-width:0}
+button,a{touch-action:manipulation}
+@media(max-width:760px){
+  body{padding-left:clamp(12px,3.5vw,22px);padding-right:clamp(12px,3.5vw,22px)}
+  main{width:100%}
+  main:before,main:after{width:54px;height:54px}
+  .spa-inner{padding-left:0;padding-right:0}
+  .spa-top{align-items:flex-start;padding:12px 0 18px}
+  .spa-back{max-width:100%;min-height:42px;padding:9px 12px;font-size:12px}
+  .spa-meta{font-size:8px;letter-spacing:.1em}
+  .archive-intro{padding:25px 0 20px}
+  .archive-intro h1{font-size:clamp(42px,11vw,66px);line-height:.98;overflow-wrap:anywhere}
+  .archive-intro p,.projects-intro p{font-size:15px;line-height:1.7}
+  .archive-grid{grid-template-columns:minmax(0,1fr);gap:18px;padding:24px 0 54px}
+  .archive-card{padding:10px}
+  .archive-card-art{height:clamp(180px,58vw,300px)}
+  .archive-card-meta{font-size:8px;letter-spacing:.1em;flex-wrap:wrap}
+  .archive-card h2{font-size:clamp(24px,7vw,31px)}
+  .archive-card p{font-size:14px;line-height:1.7}
+  .archive-kind-grid{grid-template-columns:minmax(0,1fr)}
+  .archive-kind-grid>div{padding:17px}
+  .archive-detail-art{max-height: min(68vh,420px);width:100%;object-fit:contain}
+  .archive-detail-links{gap:10px}
+  .archive-detail-links a{font-size:9px;line-height:1.6}
+  .projects-intro{padding:32px 0 24px}
+  .projects-intro h1{font-size:clamp(48px,12vw,76px);overflow-wrap:anywhere}
+  .project-list{padding:22px 0 12px}
+  .project-entry{grid-template-columns:minmax(0,1fr);gap:18px;padding:12px}
+  .project-preview{width:100%;min-height:0;aspect-ratio:1.48}
+  .project-preview-image{min-height:0}
+  .project-entry-meta{flex-wrap:wrap;font-size:8px;line-height:1.6}
+  .project-entry-copy h2{font-size:clamp(32px,9vw,46px);margin:14px 0 10px}
+  .project-entry-copy p{font-size:14px;line-height:1.7}
+  .project-entry-url{font-size:8px;line-height:1.7}
+  .project-footnote{padding-bottom:34px;line-height:1.7}
+  .artist-feature{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+  .artist-feature-copy{min-width:0}
+  .artist-name{font-size:clamp(38px,10vw,64px);overflow-wrap:anywhere}
+  .artist-lede,.artist-story{font-size:15px;line-height:1.75}
+  .artist-featured-album{margin-top:20px}
+  .artist-stack{width:100%;max-width:100%;min-height:260px}
+  .artist-print{max-width:82vw}
+  .artist-detail-hero{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+  .artist-detail-hero>img{width:100%;max-height:58vh;object-fit:contain;order:-1}
+  .artist-detail-hero h1{font-size:clamp(42px,11vw,72px);line-height:.98;overflow-wrap:anywhere}
+  .artist-section{padding:28px 0}
+  .artist-section h2{font-size:clamp(25px,7vw,38px);line-height:1.08}
+  .artist-section-kicker,.artist-pronounce{font-size:9px;letter-spacing:.12em;line-height:1.6}
+  .artist-albums,.artist-timeline{grid-template-columns:minmax(0,1fr);gap:12px}
+  .artist-sources{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+  .artist-sources a{overflow-wrap:anywhere;line-height:1.6}
+  .artist-caption{font-size:8px}
+  .who-socials{flex-wrap:wrap;gap:14px}
+  .archive-card-cta{font-size:9px}
+}
+@media(max-width:420px){
+  body{padding-left:11px;padding-right:11px}
+  .spa-top{gap:8px}
+  .spa-meta{font-size:7px;letter-spacing:.08em}
+  .archive-card-art{height:190px}
+  .archive-card{padding:9px}
+  .project-entry{padding:10px}
+  .project-preview{aspect-ratio:1.35}
+  .artist-detail-hero>img{max-height:48vh}
+  .artist-section{padding:23px 0}
+  .artist-section h2{font-size:25px}
+  .artist-stack{min-height:220px}
+}
+@media(hover:none){
+  .archive-card:hover,.project-entry:hover,.gate-button:hover{transform:none;box-shadow:none}
+  .archive-card:active,.project-entry:active{transform:scale(.99)}
+}
+@media(prefers-reduced-motion:reduce){
+  html:focus-within{scroll-behavior:auto}
+}
