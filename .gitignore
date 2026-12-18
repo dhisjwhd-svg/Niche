@@ -1,0 +1,17 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
+
+# Logs and temporary output
+*.log
+*.tmp
+.cache/
+
+# Dependencies and generated build output
+node_modules/
+dist/
+coverage/
