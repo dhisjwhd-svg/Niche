@@ -1,4 +1,4 @@
-(()=>{const home=document.querySelector('main');const enter=document.getElementById('gateButton');if(!home||!enter)return;let view='home';let shell=null;const style=document.createElement('style');style.textContent=`
+(()=>{const home=document.querySelector('main');const enter=document.getElementById('gateButton');if(!home||!enter)return;let view='home';let shell=null;enter.addEventListener('click',function(){try{showExplore();window.scrollTo({top:0,left:0,behavior:'auto'});}catch(error){console.error('Niche entry failed:',error);enter.disabled=false;const status=document.getElementById('gateStatus');if(status){status.textContent='Please refresh and try again.';status.classList.add('show');}}});const style=document.createElement('style');style.textContent=`
 .spa-view{min-height:100vh;padding:clamp(22px,5vw,64px);background:radial-gradient(ellipse at 50% 0%,#f5f5f1 0%,#fff 58%);color:#111;font-family:Syne,Inter,sans-serif}
 .spa-view{transform-origin:50% 30%;will-change:opacity,transform,filter}
 .spa-view.spa-entering{animation:spaPageReveal .72s cubic-bezier(.16,1,.3,1) both}
@@ -419,8 +419,6 @@ function showBibleDetails(){
 }
 function makeNicheTransition(){const overlay=document.createElement('div');overlay.className='niche-transition';overlay.setAttribute('aria-hidden','true');const grid=document.createElement('div');grid.className='transition-grid';for(let i=0;i<36;i++){const tile=document.createElement('i');tile.style.setProperty('--tile',String(i));grid.appendChild(tile);}const lines=document.createElement('div');lines.className='transition-lines';lines.innerHTML='<i></i><i></i><i></i><i></i>';overlay.append(grid,lines);document.body.appendChild(overlay);return overlay;}
 function playHomepageIntro(){let overlay;try{overlay=makeNicheTransition();document.body.classList.add('opening');window.setTimeout(()=>{overlay.classList.add('is-releasing');window.setTimeout(()=>{overlay.remove();document.body.classList.remove('opening');},520);},720);}catch(error){console.error('Niche homepage intro error:',error);if(overlay)overlay.remove();document.body.classList.remove('opening');}}
-const openArchive=()=>{if(view!=='home')return;showExplore();window.scrollTo({top:0,left:0,behavior:'auto'});};
-enter.addEventListener('click',openArchive);
 playHomepageIntro();
 const requestedCategory = new URLSearchParams(window.location.search).get('category');
 const archiveCategories = ['Artist','Apps','Projects','Books & Manga','Games','Instruments','Anime'];
