@@ -660,3 +660,28 @@ main:before,main:after{width:clamp(48px,7vw,92px);height:clamp(48px,7vw,92px);bo
 .artist-original-title--detail{margin:0 0 18px;font-size:14px}
 /* Keep full cover artwork visible so each Forest of Piano volume reads distinctly. */
 .artist-print img{object-fit:contain;background:#fff}
+
+
+/* Books & Manga feature alignment and reliable story controls */
+.book-feature-block{position:relative;isolation:isolate;overflow:visible}
+.book-feature-block .artist-feature{grid-template-columns:minmax(0,1fr) minmax(300px,.9fr);gap:clamp(28px,4.5vw,64px);align-items:center}
+.book-feature-block .artist-feature-copy{width:100%;min-width:0}
+.book-feature-block .artist-feature-link{appearance:none;display:block;width:100%;max-width:100%;margin:0;padding:0;border:0;border-radius:0;background:transparent;color:inherit;text-align:left;font:inherit;line-height:inherit;box-shadow:none;white-space:normal}
+.book-feature-block .artist-feature-link:hover{background:transparent;color:inherit;box-shadow:none}
+.book-feature-block .artist-feature-link:focus-visible{outline:2px solid #a88e76;outline-offset:8px}
+.book-feature-block .artist-name{max-width:100%;overflow-wrap:normal}
+.book-feature-block .artist-name--long{font-size:clamp(48px,6.4vw,76px);line-height:.94;letter-spacing:-.075em;max-width:10ch}
+.book-feature-block .artist-original-title{max-width:43ch}
+.book-feature-block .artist-lede{margin:24px 0;max-width:49ch}
+.book-feature-block .artist-cta{margin-top:2px;min-height:34px;align-items:center}
+.book-feature-block .artist-feature>div:last-child{width:100%;min-width:0;max-width:440px;justify-self:end}
+.book-feature-block .artist-stack{width:100%;max-width:440px;height:clamp(350px,39vw,450px);margin:0 auto}
+.book-feature-block .artist-print{width:70%;height:82%}
+.book-feature-block .artist-caption{width:100%;max-width:440px}
+.artist-detail-title--long{font-size:clamp(42px,6.5vw,72px)!important;line-height:.98!important;letter-spacing:-.07em!important;max-width:13ch}
+@media(max-width:760px){
+ .book-feature-block .artist-feature{grid-template-columns:minmax(0,1fr);gap:22px}
+ .book-feature-block .artist-feature>div:last-child{max-width:440px;justify-self:start}
+ .book-feature-block .artist-stack{height:clamp(300px,78vw,410px)}
+ .book-feature-block .artist-name--long{font-size:clamp(42px,11vw,62px);max-width:11ch}
+}
