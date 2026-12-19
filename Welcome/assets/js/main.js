@@ -401,4 +401,7 @@ function playHomepageIntro(){let overlay;try{overlay=makeNicheTransition();docum
 const openArchive=()=>{if(view!=='home')return;showExplore();window.scrollTo({top:0,left:0,behavior:'auto'});};
 enter.addEventListener('click',openArchive);
 playHomepageIntro();
+const requestedCategory = new URLSearchParams(window.location.search).get('category');
+const archiveCategories = ['Artist','Apps','Projects','Books & Manga','Games','Instruments'];
+if (requestedCategory && archiveCategories.includes(requestedCategory)) { showExplore(); showCategory(requestedCategory); }
 })();
