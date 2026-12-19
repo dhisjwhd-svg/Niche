@@ -378,6 +378,17 @@ function showBooksHome(){
  shell.innerHTML='<div class="spa-inner"><header class="spa-top"><button class="spa-back" type="button" id="booksBack">← Back</button><span class="spa-meta">PERSONAL ARCHIVE / BOOKS & MANGA</span></header><section class="archive-intro"><span class="artist-pronounce">BOOKS, STORIES & ILLUSTRATED WORLDS</span><h1>Books & Manga</h1><p>Stories I keep coming back to, from scripture to long-running manga series.</p></section><div class="artist-wrap">'+feature+'</div></div>';
  shell.style.background='#fff';
  shell.querySelector('#booksBack').addEventListener('click',showExplore);
+ // Bind each story control directly as well as keeping delegated support. This
+ // prevents clicks on nested SVG/text elements from becoming inert after rerenders.
+ shell.querySelectorAll('[data-book-open],[data-book-stack]').forEach(function(trigger){
+  trigger.addEventListener('click',function(e){
+   e.preventDefault();
+   e.stopPropagation();
+   const id=trigger.getAttribute('data-book-open')||trigger.getAttribute('data-book-stack');
+   if(id==='bible')showBibleDetails();
+   else if(['your-lie','forest-piano','all-works-maid','onepiece','fragrant-flower','haimiya','vinland'].includes(id))showMangaDetails(id);
+  });
+ });
  // One capture-phase delegated handler keeps story buttons and cover stacks
  // functional even when the archive content is replaced.
  shell.addEventListener('click',function(e){
