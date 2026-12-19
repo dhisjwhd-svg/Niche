@@ -378,7 +378,15 @@ function showBooksHome(){
  shell.innerHTML='<div class="spa-inner"><header class="spa-top"><button class="spa-back" type="button" id="booksBack">← Back</button><span class="spa-meta">PERSONAL ARCHIVE / BOOKS & MANGA</span></header><section class="archive-intro"><span class="artist-pronounce">BOOKS, STORIES & ILLUSTRATED WORLDS</span><h1>Books & Manga</h1><p>Stories I keep coming back to, from scripture to long-running manga series.</p></section><div class="artist-wrap">'+feature+'</div></div>';
  shell.style.background='#fff';
  shell.querySelector('#booksBack').addEventListener('click',showExplore);
- shell.onclick=function(e){const trigger=e.target.closest('[data-book-open],[data-book-stack]');if(!trigger||!shell.contains(trigger))return;e.preventDefault();const id=trigger.getAttribute('data-book-open')||trigger.getAttribute('data-book-stack');if(id==='bible')showBibleDetails();else showMangaDetails(id);};
+ shell.querySelectorAll('[data-book-open],[data-book-stack]').forEach(function(trigger){
+  trigger.addEventListener('click',function(e){
+   e.preventDefault();
+   const id=trigger.getAttribute('data-book-open')||trigger.getAttribute('data-book-stack');
+   if(id==='bible')showBibleDetails();
+   else showMangaDetails(id);
+  });
+ });
+ shell.onclick=null;
 }
 function showMangaDetails(id){
  const entries={
