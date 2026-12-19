@@ -1,41 +1,44 @@
 # Content and design guide
 
-Niche should feel like a personal editorial space: considered, warm, minimal, and distinctly human.
+My Niches should feel like a personal editorial archive: considered, welcoming, visually distinct, and written by a real person.
 
 ## Visual direction
 
-- Keep the existing clean editorial language: generous spacing, crisp type, fine rules, and intentional image placement.
+- Keep the existing editorial language: generous spacing, clear typography, fine rules, and intentional image placement.
 - Prefer a few strong visual elements over piles of cards, badges, gradients, or decorative effects.
-- Use SVG for interface icons when it improves clarity; keep icons consistent in stroke and scale.
-- Avoid generic filler copy. Descriptions should say something specific about the subject.
-- Keep image crops intentional. Preserve artwork and photography rather than forcing everything into identical rounded cards.
+- Use SVG for interface icons when it improves clarity; keep stroke, scale, and visual weight consistent.
+- Avoid generic filler. Every description should tell visitors something specific and worth knowing.
+- Give images thoughtful crops and enough room to breathe. Do not force every image into the same shape.
 
-## Content
+## Writing and content
 
-- Give each section a distinct purpose; avoid repeating the same material in multiple sections.
-- Use accurate names, descriptions, and source links.
-- Add meaningful `alt` text to informative images. Use empty alt text only for purely decorative imagery.
-- Keep external links descriptive and make them open the intended destination.
-- Do not expose private account information or personal playlists unintentionally.
+- Give each section a clear purpose and avoid repeating the same introduction in several places.
+- Use accurate names, titles, creator credits, dates, and descriptions.
+- Keep summaries engaging, concise, and spoiler-conscious unless a page clearly signals otherwise.
+- Distinguish personal opinion from factual background.
+- Link to official publishers, artist pages, app stores, project pages, or other reliable primary sources when possible.
+- Credit photography and artwork where required.
+- Do not invent personal details about public figures or contributors.
 
 ## Code and assets
 
 - Put styles in `Welcome/assets/css/main.css`.
-- Put interactions in `Welcome/assets/js/main.js`.
-- Keep page content and semantic markup in `Welcome/index.html`.
-- Store shared site images in the root `assets/` directory.
+- Put navigation and interactions in `Welcome/assets/js/main.js`.
+- Keep the main page structure in `Welcome/index.html`.
+- Store shared site images and artwork in the root `assets/` directory.
 - Name new assets with lowercase, descriptive, hyphen-separated names, for example `laufey-live-photo.jpg`.
-- Compress large images before adding them. Prefer modern formats when browser support and source quality allow.
-- Update all references when renaming or removing an asset.
+- Compress large images before adding them. Choose a suitable format while preserving image quality.
+- Update every reference when renaming or removing an asset.
 
 ## Interaction and accessibility
 
 - Keep navigation usable with a keyboard and provide visible focus states.
-- Ensure controls have accessible names.
+- Give interactive controls accessible names.
+- Add meaningful alternative text to informative images; use empty alt text only for decorative images.
 - Keep text readable on mobile and avoid horizontal overflow.
 - Preserve reduced-motion support.
-- When opening a new section, start at its beginning and preserve a clear way back.
+- When opening a new section, start at its beginning and provide a clear way back.
 
-## Deployment discipline
+## Publishing checks
 
-Keep the site static and GitHub Pages friendly. Validate JavaScript, inspect changed paths, and wait for the latest Pages workflow to finish successfully before announcing a release.
+Keep the site compatible with GitHub Pages. After a substantial change, validate JavaScript, inspect asset paths, test the main navigation and story links, check mobile presentation, and wait for the latest Pages workflow to succeed before announcing that the update is live.
