@@ -352,7 +352,7 @@ function showArchiveDetails(kind,index){
 
 function showAppsHome(){
  view='Apps';shell.style.background='#fff';
- shell.innerHTML=\`
+ shell.innerHTML=`
  <div class="spa-inner synthetiq-page">
   <header class="spa-top synthetiq-top"><button class="spa-back" type="button" id="appsBack">← Back</button><span class="spa-meta">PERSONAL ARCHIVE / APPS</span><span class="synthetiq-index">FEATURED APP <b>01 / 01</b></span></header>
   <section class="synthetiq-hero" aria-labelledby="synthetiq-title">
@@ -384,7 +384,7 @@ function showAppsHome(){
    <p class="synthetiq-note">Only connect sources and install modules that you trust and are authorised to access. A public repository does not automatically make every linked source legitimate.</p>
   </section>
   <footer class="synthetiq-footer"><span class="synthetiq-brandmark">S</span><span>SYNTHETIQ PLAYER</span><a href="https://www.synthetiq.uk/invite/player" target="_blank" rel="noopener noreferrer">OFFICIAL WEBSITE ↗</a><span>PERSONAL ARCHIVE / 2026</span></footer>
- </div>\`;
+ </div>`;
  shell.querySelector('#appsBack').addEventListener('click',showExplore);
  const copyModuleButton=shell.querySelector('#copyModuleLink');
  copyModuleButton.addEventListener('click',async()=>{const link='https://github.com/kas021/Synthetiq-Modules';let copied=false;try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(link);copied=true;}else{const field=document.createElement('textarea');field.value=link;field.setAttribute('readonly','');field.style.position='fixed';field.style.opacity='0';document.body.appendChild(field);field.select();copied=document.execCommand('copy');field.remove();}}catch(error){copied=false;}copyModuleButton.textContent=copied?'COPIED ✓':'COPY LINK';copyModuleButton.classList.toggle('is-copied',copied);copyModuleButton.setAttribute('aria-label',copied?'Module link copied':'Copy failed; select the repository link');});
