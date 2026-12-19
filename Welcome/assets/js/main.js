@@ -423,6 +423,6 @@ const openArchive=()=>{if(view!=='home')return;showExplore();window.scrollTo({to
 enter.addEventListener('click',openArchive);
 playHomepageIntro();
 const requestedCategory = new URLSearchParams(window.location.search).get('category');
-const archiveCategories = ['Artist','Apps','Projects','Books & Manga','Games','Instruments'];
+const archiveCategories = ['Artist','Apps','Projects','Books & Manga','Games','Instruments','Anime'];
 if (requestedCategory && archiveCategories.includes(requestedCategory)) { showExplore(); showCategory(requestedCategory); }
 })();
