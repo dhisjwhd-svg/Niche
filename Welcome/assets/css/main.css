@@ -663,7 +663,7 @@ main:before,main:after{width:clamp(48px,7vw,92px);height:clamp(48px,7vw,92px);bo
 
 
 /* Forest of Piano — show all three verified volume covers at once. */
-.artist-feature-link{width:100%;padding:0;border:0;background:transparent;color:inherit;text-align:left;font:inherit;cursor:pointer}
+button.artist-feature-link{width:100%;padding:0;border:0;background:transparent;color:inherit;text-align:left;font:inherit;cursor:pointer}
 .artist-feature-link:focus-visible{outline:3px solid #8ca6c7;outline-offset:6px;border-radius:4px}
 .artist-stack--covers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.4vw,16px);align-items:start;width:100%;height:auto;min-height:0;max-width:520px;margin:0 auto;padding:8px 0 14px;cursor:pointer}
 .artist-stack--covers .artist-print{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:2/3;padding:6px 6px 28px;transform:none!important;z-index:1;box-shadow:0 10px 24px #2b21151c;border-radius:2px}
