@@ -2,40 +2,46 @@
 
 ## Entry points
 
-- The repository-root `index.html` forwards to `/Niche/Welcome/`.
-- `Welcome/index.html` is the canonical application entry.
-- `NICHE/index.html` remains as a compatibility redirect for the older `/NICHE/` route.
+- The repository-root `index.html` redirects visitors to `/Niche/Welcome/`.
+- `Welcome/index.html` is the canonical website entry point.
+- `NICHE/index.html` preserves the older uppercase route and redirects it to the canonical experience.
+
+These redirects are intentional. Keep them in place unless the public URLs are being changed deliberately.
 
 ## Application layers
 
 | File | Responsibility |
-|---|---|
-| `Welcome/index.html` | Semantic page structure, content, and section markup |
-| `Welcome/assets/css/main.css` | Typography, layout, responsive rules, transitions, and reduced-motion support |
-| `Welcome/assets/js/main.js` | Single-page navigation, category rendering, interactions, and state |
+| --- | --- |
+| `Welcome/index.html` | Main page structure and markup |
+| `Welcome/assets/css/main.css` | Typography, layout, responsive styling, transitions, and reduced-motion support |
+| `Welcome/assets/js/main.js` | In-page navigation, category content, interactions, and state |
+| `assets/` | Shared photographs, artwork, and project visuals |
 
-The CSS and JavaScript were separated from the HTML so each layer can be maintained without searching through one very large file. The application remains a static GitHub Pages site; no build step or framework is required.
-
-## Shared assets
-
-The root `assets/` directory holds image files referenced by the experience. The page uses relative paths for repository-owned images so those files are served from the same GitHub Pages deployment.
-
-Keep existing asset filenames stable unless every reference is updated in the same change.
+The main stylesheet and JavaScript are kept separate from the HTML to make the large experience easier to maintain. The site is static and does not require a framework, package manager, or build step.
 
 ## Navigation principles
 
 - Keep the main experience on its canonical URL.
 - Use the existing in-page navigation patterns for sections and categories.
 - Preserve working back controls and scroll-to-top behavior when opening a section.
-- Do not revive the old empty category placeholder pages as separate destinations.
+- Keep individual feature pages connected to their category and provide a clear way back.
+- Do not replace working archive destinations with empty placeholder pages.
+
+## Asset paths
+
+The main page lives one directory below the repository root. Repository-owned shared images are therefore normally referenced from the page with paths such as `../assets/example.jpg`.
+
+Keep filenames stable unless every reference is updated in the same change. Prefer descriptive, lowercase, hyphen-separated names for new files.
 
 ## Quality checks
 
-Before merging or publishing a change:
+Before publishing a change:
 
-1. Confirm the HTML still points to the external stylesheet and script.
-2. Validate the JavaScript syntax.
-3. Check that all local asset paths exist in the repository.
-4. Check mobile layout and keyboard focus states.
-5. Respect `prefers-reduced-motion`.
-6. Confirm the GitHub Pages workflow succeeds for the latest commit.
+1. Confirm the HTML still loads the external stylesheet and script.
+2. Validate JavaScript syntax.
+3. Check that local asset paths resolve to files in the repository.
+4. Test category navigation, story-page buttons, and back controls.
+5. Check mobile layout, keyboard focus, and horizontal overflow.
+6. Respect `prefers-reduced-motion`.
+7. Review browser-console errors and broken images.
+8. Confirm the latest GitHub Pages workflow succeeds for the latest commit.
