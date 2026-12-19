@@ -653,3 +653,10 @@ main:before,main:after{width:clamp(48px,7vw,92px);height:clamp(48px,7vw,92px);bo
 /* Long manga titles keep the shared archive layout while scaling cleanly. */
 .artist-name--long{font-size:clamp(28px,6vw,46px);line-height:1.08;max-width:19ch}
 .artist-detail-title--long{font-size:clamp(30px,5vw,54px)!important;line-height:1.08!important;max-width:19ch}
+
+
+/* Original series title stays readable beneath the archive title. */
+.artist-original-title{max-width:42ch;margin:7px 0 0;color:#8b8177;font:italic 13px/1.65 Georgia,serif;letter-spacing:.01em}
+.artist-original-title--detail{margin:0 0 18px;font-size:14px}
+/* Keep full cover artwork visible so each Forest of Piano volume reads distinctly. */
+.artist-print img{object-fit:contain;background:#fff}
