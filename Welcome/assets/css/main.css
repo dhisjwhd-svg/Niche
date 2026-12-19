@@ -649,3 +649,7 @@ main:before,main:after{width:clamp(48px,7vw,92px);height:clamp(48px,7vw,92px);bo
     animation:none!important;filter:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important
   }
 }
+
+/* Long manga titles keep the shared archive layout while scaling cleanly. */
+.artist-name--long{font-size:clamp(28px,6vw,46px);line-height:1.08;max-width:19ch}
+.artist-detail-title--long{font-size:clamp(30px,5vw,54px)!important;line-height:1.08!important;max-width:19ch}
