@@ -543,3 +543,109 @@ main:before,main:after{width:clamp(48px,7vw,92px);height:clamp(48px,7vw,92px);bo
   .artist-viewer img{max-height:calc(100dvh - 100px)}
   .artist-viewer p{bottom:7px}
 }
+
+
+/* Moonflower — animated editorial entrance cover */
+.hero{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse at 77% 18%,#e8e5dc88 0,transparent 38%),
+    linear-gradient(135deg,#fbfaf7 0%,#f5f4f0 56%,#eeece5 100%);
+  animation:coverFade .9s cubic-bezier(.16,1,.3,1) both;
+}
+.hero:before{
+  content:"";
+  position:absolute;inset:0;z-index:-1;pointer-events:none;
+  opacity:.28;
+  background-image:linear-gradient(#aaa69b18 1px,transparent 1px),linear-gradient(90deg,#aaa69b18 1px,transparent 1px);
+  background-size:54px 54px;
+  mask-image:linear-gradient(115deg,#000 0%,transparent 72%);
+}
+.hero:after{
+  content:"MF — 001";
+  position:absolute;right:clamp(18px,4vw,56px);top:clamp(14px,2.5vw,30px);
+  color:#aaa69d;font:9px "DM Mono",monospace;letter-spacing:.2em;
+}
+.hero-layout{position:relative;z-index:1}
+.hero-image{
+  position:relative;
+  background:#e6e2d8;
+  box-shadow:12px 12px 0 #e7e4dc,13px 13px 0 #171714,0 30px 75px #29271f18;
+  transform:translateY(0) rotate(-.65deg);
+  animation:coverImageIn 1.05s cubic-bezier(.16,1,.3,1) .08s both;
+  transition:transform .65s cubic-bezier(.16,1,.3,1),box-shadow .65s;
+}
+.hero-image:hover{transform:translateY(-5px) rotate(0deg);box-shadow:16px 17px 0 #e7e4dc,17px 18px 0 #171714,0 38px 85px #29271f20}
+.hero-image:before{inset:13px;border:1px solid #ffffffa8;box-shadow:inset 0 0 0 1px #17171412}
+.hero-image:after{
+  content:"NICHE / PERSONAL ARCHIVE     •     VOL. 001";
+  left:25px;bottom:24px;padding:9px 12px;
+  color:#fff;background:#171714b8;backdrop-filter:blur(8px);
+  font-size:8px;letter-spacing:.17em;text-shadow:none;
+}
+.hero-image img{
+  animation:photoReveal 1.25s cubic-bezier(.16,1,.3,1) .12s both;
+  transform-origin:center;
+}
+.hero-content{animation:contentRise .9s cubic-bezier(.16,1,.3,1) .18s both}
+.hero-content .eyebrow{animation:metaReveal .7s ease .3s both}
+.hero-content h1 span{
+  animation:letterReveal .9s cubic-bezier(.16,1,.3,1) both;
+  animation-delay:calc(.38s + var(--i)*.055s);
+}
+.hero-content .subline{animation:contentRise .7s ease .88s both}
+.hero-description{animation:contentRise .7s ease 1s both}
+.hero-content .visual{position:relative;overflow:hidden;animation:contentRise .8s ease 1.08s both}
+.hero-content .visual:before{
+  content:"";position:absolute;top:0;left:-45%;width:28%;height:1px;
+  background:linear-gradient(90deg,transparent,#b36c4e,transparent);
+  animation:editorialGlint 4.8s ease-in-out 1.3s infinite;
+}
+.hero-content .hero-art g:first-child path{
+  stroke-dasharray:520;stroke-dashoffset:520;
+  animation:drawGeometry 1.5s cubic-bezier(.16,1,.3,1) .75s forwards;
+}
+.hero-content .hero-art g:last-child rect{
+  transform-box:fill-box;transform-origin:center;
+  animation:markerPop .55s cubic-bezier(.16,1,.3,1) both;
+}
+.hero-content .hero-art g:last-child rect:nth-child(1){animation-delay:1.1s}
+.hero-content .hero-art g:last-child rect:nth-child(2){animation-delay:1.22s}
+.hero-content .hero-art g:last-child rect:nth-child(3){animation-delay:1.34s}
+.hero-content .hero-art g:last-child rect:nth-child(4){animation-delay:1.46s}
+.hero-content .hero-art g:last-child rect:nth-child(5){animation-delay:1.58s}
+.hero-content .gate-button{
+  position:relative;overflow:hidden;
+  animation:contentRise .7s ease 1.18s both;
+}
+.hero-content .gate-button:before{
+  content:"";position:absolute;inset:0;left:-120%;width:75%;
+  background:linear-gradient(100deg,transparent,#ffffff24,transparent);
+  transform:skewX(-18deg);transition:left .7s cubic-bezier(.16,1,.3,1);
+}
+.hero-content .gate-button:hover:before{left:135%}
+.hero-footnote{animation:contentRise .65s ease 1.3s both}
+@keyframes coverFade{from{opacity:0}to{opacity:1}}
+@keyframes coverImageIn{from{opacity:0;transform:translateY(34px) rotate(-2deg) scale(.975);filter:blur(7px)}to{opacity:1;transform:translateY(0) rotate(-.65deg) scale(1);filter:blur(0)}}
+@keyframes photoReveal{from{transform:scale(1.055);filter:brightness(.82) saturate(.75)}to{transform:scale(1);filter:brightness(1) saturate(1)}}
+@keyframes contentRise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes metaReveal{from{opacity:0;letter-spacing:.32em;transform:translateX(-10px)}to{opacity:1;letter-spacing:.19em;transform:translateX(0)}}
+@keyframes editorialGlint{0%,12%{left:-45%;opacity:0}28%{opacity:1}62%,100%{left:120%;opacity:0}}
+@keyframes drawGeometry{to{stroke-dashoffset:0}}
+@keyframes markerPop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
+@media(max-width:760px){
+  .hero:after{top:10px;right:14px;font-size:8px}
+  .hero-image{transform:none;box-shadow:7px 7px 0 #e7e4dc,8px 8px 0 #171714}
+  .hero-image:hover{transform:none}
+  .hero-image:after{left:15px;bottom:14px;padding:7px 9px;font-size:7px}
+  .hero-content .hero-art g:first-child path{animation-duration:1s}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero,.hero-image,.hero-image img,.hero-content,.hero-content .eyebrow,.hero-content h1 span,
+  .hero-content .subline,.hero-description,.hero-content .visual,.hero-content .gate-button,
+  .hero-footnote,.hero-content .hero-art g:first-child path,.hero-content .hero-art g:last-child rect{
+    animation:none!important;filter:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important
+  }
+}
