@@ -737,3 +737,41 @@ main:before,main:after{width:clamp(48px,7vw,92px);height:clamp(48px,7vw,92px);bo
  .artist-detail-hero{grid-template-columns:minmax(0,1fr);gap:24px}
  .artist-detail-hero>img{order:-1;max-height:54vh}
 }
+
+/* One clean Socials entry point in My Corner */
+.who-socials-trigger{appearance:none;display:inline-flex;align-items:center;gap:14px;min-width:210px;margin-top:30px;padding:10px 17px 10px 11px;border:1px solid #e5e5df;border-radius:999px;background:#fff;color:#171715;text-align:left;cursor:pointer;box-shadow:0 5px 18px #11111108;transition:transform .24s cubic-bezier(.2,.8,.2,1),border-color .24s,box-shadow .24s,background .24s}
+.who-socials-trigger:hover{transform:translateY(-3px);border-color:#c9c9c1;background:#fdfdfb;box-shadow:0 12px 28px #11111110}
+.who-socials-trigger:focus-visible{outline:3px solid #b8c8df;outline-offset:4px}
+.social-orbit{width:42px;height:42px;display:grid;place-items:center;flex:0 0 42px;border-radius:50%;background:#171715;color:#fff;transition:transform .35s cubic-bezier(.2,.8,.2,1),background .25s}
+.social-orbit svg{width:23px;height:23px}
+.who-socials-trigger:hover .social-orbit{transform:rotate(35deg);background:#514d63}
+.socials-trigger-copy{display:flex;flex-direction:column;gap:3px}
+.socials-trigger-copy strong{font:650 14px/1.1 Inter,Arial,sans-serif;letter-spacing:.01em}
+.socials-trigger-copy small{font:9px/1.4 'DM Mono',monospace;letter-spacing:.04em;color:#85847d}
+.socials-trigger-arrow{margin-left:auto;color:#8b8a82;font:18px/1 Arial,sans-serif;transition:transform .22s,color .22s}
+.who-socials-trigger:hover .socials-trigger-arrow{transform:translate(2px,-2px);color:#171715}
+.socials-page{min-height:100vh}
+.socials-hero{padding:clamp(58px,10vh,108px) 0 38px;max-width:760px}
+.socials-title-row{display:flex;align-items:center;gap:16px;margin:14px 0}
+.socials-title-mark{width:clamp(42px,6vw,64px);height:clamp(42px,6vw,64px);display:grid;place-items:center;border:1px solid #e7e7e1;border-radius:50%;font-size:clamp(24px,3vw,34px);color:#514d63}
+.socials-title-row h1{margin:0;font:700 clamp(54px,9vw,94px)/.95 Syne,Inter,sans-serif;letter-spacing:-.075em;color:#151513}
+.socials-title-row h1 span{color:#aaa79e}
+.socials-lede{max-width:520px;margin:20px 0 24px;color:#66665f;font:15px/1.85 Inter,Arial,sans-serif}
+.socials-count{font:9px/1.5 'DM Mono',monospace;letter-spacing:.15em;color:#96958d}
+.socials-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:28px 0 76px;border-top:1px solid #e9e9e4}
+.socials-list a{position:relative;display:flex;align-items:center;gap:14px;min-width:0;min-height:116px;padding:18px 16px;border:1px solid #e7e7e1;border-radius:18px;background:#fff;color:#171715;text-decoration:none;box-shadow:0 5px 18px #11111105;transition:transform .25s,border-color .25s,box-shadow .25s,background .25s}
+.socials-list a:hover{transform:translateY(-5px);border-color:#d1d1c9;box-shadow:0 16px 32px #11111110;background:#fdfdfb}
+.socials-list a:focus-visible{outline:3px solid #b8c8df;outline-offset:4px}
+.socials-list .social-icon{width:46px;height:46px;flex:0 0 46px;display:grid;place-items:center;border-radius:14px;background:#171715;color:#fff}
+.socials-list .social-tiktok .social-icon{background:#111}
+.socials-list .social-instagram .social-icon{background:linear-gradient(135deg,#feda75,#fa7e1e 28%,#d62976 64%,#4f5bd5)}
+.socials-list .social-shionami .social-icon{background:#514d63}
+.socials-list .social-icon svg{width:25px;height:25px}
+.socials-list .social-copy{display:flex;flex-direction:column;gap:6px;min-width:0}
+.socials-list .social-platform{font:650 14px/1.1 Inter,Arial,sans-serif}
+.socials-list .social-handle{font:10px/1.4 'DM Mono',monospace;color:#85847d;overflow-wrap:anywhere}
+.socials-list .social-open{margin-left:auto;color:#88877f;transition:transform .2s}
+.socials-list a:hover .social-open{transform:translate(2px,-2px)}
+.socials-footer{display:flex;justify-content:space-between;gap:14px;padding:18px 0;border-top:1px solid #e9e9e4;color:#99988f;font:9px/1.5 'DM Mono',monospace;letter-spacing:.14em}
+@media(max-width:760px){.socials-list{grid-template-columns:1fr;gap:10px;padding-bottom:54px}.socials-list a{min-height:88px;padding:14px 16px}.socials-hero{padding-top:54px}.socials-footer{font-size:8px}}
+@media(prefers-reduced-motion:reduce){.who-socials-trigger,.social-orbit,.socials-list a,.socials-list .social-open{transition:none!important}}
