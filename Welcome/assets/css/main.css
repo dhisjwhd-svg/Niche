@@ -801,7 +801,7 @@ main:before,main:after{width:clamp(48px,7vw,92px);height:clamp(48px,7vw,92px);bo
 
 
 /* Waxc Snap — vinyl app archive entry */
-.waxc-feature .player-feature-head{display:flex;align-items:center;gap:24px}
-.waxc-feature .player-feature-head>div{position:relative;z-index:1;min-width:0}
-.waxc-feature .player-feature-grid{margin-top:14px}
-@media(max-width:620px){.waxc-feature .player-feature-head{align-items:flex-start;flex-direction:column;gap:16px}}
+.waxsnap-feature .player-feature-head{display:flex;align-items:center;gap:24px}
+.waxsnap-feature .player-feature-head>div{position:relative;z-index:1;min-width:0}
+.waxsnap-feature .player-feature-grid{margin-top:14px}
+@media(max-width:620px){.waxsnap-feature .player-feature-head{align-items:flex-start;flex-direction:column;gap:16px}}
