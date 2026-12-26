@@ -798,3 +798,10 @@ main:before,main:after{width:clamp(48px,7vw,92px);height:clamp(48px,7vw,92px);bo
 .hero-content .gate-button{animation-duration:.44s;animation-delay:.42s}
 .hero-footnote{animation-duration:.4s;animation-delay:.46s}
 @media(max-width:760px){.hero-content .hero-art g:first-child path{animation-duration:.72s}}
+
+
+/* Waxc Snap — vinyl app archive entry */
+.waxc-feature .player-feature-head{display:flex;align-items:center;gap:24px}
+.waxc-feature .player-feature-head>div{position:relative;z-index:1;min-width:0}
+.waxc-feature .player-feature-grid{margin-top:14px}
+@media(max-width:620px){.waxc-feature .player-feature-head{align-items:flex-start;flex-direction:column;gap:16px}}
